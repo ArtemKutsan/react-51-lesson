@@ -7,7 +7,11 @@ const todosSlice = createSlice({
   initialState,
   reducers: {
     addTodo(state, action) {
-      state.push(action.payload);
+      state.push({
+        id: crypto.randomUUID(),
+        text: action.payload,
+        completed: false,
+      });
     },
     toggleTodo(state, action) {
       const todo = state.find((todo) => todo.id === action.payload);
