@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useDispatch } from 'react-redux';
+import { Button, Input } from 'antd';
 import { addTodo } from '../redux/slices/todosSlice';
 
 function TodoForm() {
@@ -15,20 +16,23 @@ function TodoForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="mb-4">
-      <input
-        type="text"
+    <form onSubmit={handleSubmit} className="flex flex-col gap-4 mb-4">
+      <Input
         value={text}
         onChange={(event) => setText(event.target.value)}
         placeholder="Добавить задачу..."
-        className="w-full border rounded px-3 py-2 mb-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+        size="large"
+        className="rounded-xl!"
       />
-      <button
-        type="submit"
-        className="w-full bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600"
+      <Button
+        type="primary"
+        htmlType="submit"
+        block
+        size="large"
+        className="rounded-xl!"
       >
         Добавить
-      </button>
+      </Button>
     </form>
   );
 }
