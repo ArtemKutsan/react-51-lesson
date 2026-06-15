@@ -24,21 +24,21 @@ dist-ssr
 *.sw?
 
 # Шаблонный компонент
-src/components/Template/
+src/components/Template
 # AI Agent Knowledge Base & Infrastructure
-.agent/
-docs/
+.agent
+docs
 AGENTS.md
 
 # AI Tool State & Cache
-.gemini/
-.qwen/
-.codex/
-.kimi/
-.cline/
-.anthropic/
-.openai/
-.cody/
-.cursor/
-.windsurf/
-.idx/
+.gemini
+.qwen
+.codex
+.kimi
+.cline
+.anthropic
+.openai
+.cody
+.cursor
+.windsurf
+.idx
